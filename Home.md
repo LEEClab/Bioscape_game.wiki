@@ -35,7 +35,7 @@ Workflow and task managers:
 * Sophie
 * Giovanni
 * Carlos
-* Davi Raimundo 
+* Davi Raimundo <[ davirrrr24@gamil.com]( davirrrr24@gamil.com)>
 
 Communications and Marketing:
 * Sophie
