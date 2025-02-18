@@ -26,21 +26,21 @@ Concept design and Pixel Arts
 * Diorio
 
 Sound tracks:
-João
-Fernando Parre
+* João
+* Fernando Parre
 
 Workflow and task managers:
-Natan
-Sophie
-Giovanni
-Carlos
+* Natan
+* Sophie
+* Giovanni
+* Carlos
 
 Communications and Marketing:
-Sophie
-Lucas
-Walter
-Lyvia
-Karlla
+* Sophie
+* Lucas
+* Walter
+* Lyvia
+* Karlla
 
 Supervisors:
 * Milton Cesar Ribeiro <[miltinho.astronauta@gmail.com](miltinho.astronauta@gmail.com)>
