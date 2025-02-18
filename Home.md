@@ -29,6 +29,7 @@ Concept design and Pixel Arts
 Sound tracks:
 * João
 * Fernando Parre
+* Davi Raimundo <[ davirrrr24@gamil.com]( davirrrr24@gamil.com)>
 
 Workflow and task managers:
 * Natan
