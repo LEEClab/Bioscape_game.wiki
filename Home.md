@@ -29,6 +29,12 @@ Sound tracks:
 João
 Fernando Parre
 
+Workflow and task managers:
+Natan
+Sophie
+Giovanni
+Carlos
+
 Communications and Marketing:
 Sophie
 Lucas
