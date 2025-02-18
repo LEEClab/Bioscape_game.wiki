@@ -46,4 +46,4 @@ Communications and Marketing:
 
 Supervisors:
 * Milton Cesar Ribeiro <[miltinho.astronauta@gmail.com](miltinho.astronauta@gmail.com)>
-* Leonardo
+* Leonardo <[ leonardo.t.pereira13@gmail.com]( leonardo.t.pereira13@gmail.com)>
