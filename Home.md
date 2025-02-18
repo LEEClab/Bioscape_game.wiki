@@ -1,5 +1,5 @@
 * # Welcome to the BioScape Game
-
+![](https://github.com/JohnWRRC/Bioscape_game/blob/main/gifJogo.gif)
 
 ## Authors and contributors
  Authors
