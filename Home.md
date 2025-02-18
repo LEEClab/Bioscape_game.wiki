@@ -25,6 +25,7 @@ Concept design and Pixel Arts
 * Liza
 * Diorio
 
+
 Sound tracks:
 * João
 * Fernando Parre
@@ -34,6 +35,7 @@ Workflow and task managers:
 * Sophie
 * Giovanni
 * Carlos
+* Davi Raimundo 
 
 Communications and Marketing:
 * Sophie
